@@ -15,7 +15,7 @@ This fork is deliberately maintained against changes to the upstream curated plu
 
 Compare the accepted baseline with freshly fetched `upstream/main`. Adopt the latest upstream source into the maintained `main` through an owned-fork PR, retaining this contract. Review changed catalog sources and policies together with their affected plugin manifests and companion surfaces, using [README.md](README.md) as the repository layout authority. Inspect external catalog references as data, without cloning or executing their targets as part of source upkeep.
 
-Record the newly accepted upstream revision in Background when adoption is verified. Before reporting `Updated` or `Already current`, fetch upstream again and require zero upstream-only commits. Otherwise report `Blocked` with the failed stage and exact refs.
+Record the newly accepted upstream revision in Background when adoption is verified. Before reporting `Updated` or `Already current`, fetch upstream again and require zero upstream-only commits. Resolve upstream conflicts in the owned-fork PR, keeping upstream behavior plus any recorded divergence, then land it through its normal reviewed route and retry failed checks without weakening them. Escalate to Brian only when a recorded divergence's intent cannot be preserved or the same fix fails twice.
 
 ## Verify
 
